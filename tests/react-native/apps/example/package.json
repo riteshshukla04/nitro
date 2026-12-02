@@ -25,7 +25,8 @@
     "react-native-nitro-modules": "1.0.0-alpha.0",
     "react-native-safe-area-context": "^5.10.1",
     "nitro-core": "1.0.0-alpha.0",
-    "react-native-nitro-test-external": "workspace:*"
+    "react-native-nitro-test-external": "workspace:*",
+    "react-native-worklets": "^0.13.0"
   },
   "devDependencies": {
     "@babel/core": "^8.0.7",

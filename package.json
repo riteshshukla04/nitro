@@ -19,6 +19,9 @@
     "tests/react-native/packages/*",
     "tests/react-native/apps/*"
   ],
+  "overrides": {
+    "@babel/core": "^7.29.0"
+  },
   "scripts": {
     "postinstall": "bun run build",
     "build": "bun run build:core && bun nitro-rn build && bun nitro-rn-test build && bun nitro-rn-test-external build",
